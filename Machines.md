@@ -1,0 +1,1 @@
+Chaque machine vous rapporte un certain nombre d’argent , plus son cout est élevé, plus sa production par seconde est élevée et bien sur , le prix de ces machines est exponentiel, c’est a dire qu’il augemente a chaque achat de quelques %
