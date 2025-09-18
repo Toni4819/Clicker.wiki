@@ -2,8 +2,7 @@
 
 ### A chaque renaissance:
 
- - Reset des machines à zéro à chaque Rebirth
- - Coût exponentiel (+25% par Rebirth)
+ - Reset de toutes les améliorations et de l’argent à zéro à chaque Rebirth
+ - Coût évolutif (1M -> 100M -> …)
  - Boost permanent global des gains : +5% par Rebirth (cumulatif)
- - On conserve 50% des points restants après paiement
  - UI dédiée avec barre de progression vers le prochain Rebirth
